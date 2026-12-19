@@ -1,7 +1,8 @@
 # Final Project Report
 
 **Team:** Orbital Bytes  
-**Team ID:** 10732
+**Team ID:** 10732  
+**Recognition:** Finalist, ISRO IRoC-U 2026
 
 This repository is the full text and figure set of the team's Final Project Report. The original PDF is included at [`docs/Final_Project_Report.pdf`](docs/Final_Project_Report.pdf).
 
@@ -28,7 +29,7 @@ This repository is the full text and figure set of the team's Final Project Repo
 
 ## 1. Executive Summary
 
-The project consists of two interconnected systems:
+The project was a finalist entry at the ISRO IRoC-U 2026 competition. It consists of two interconnected systems:
 
 1. **Seraph Zenith Mark 2**: an autonomous drone platform for navigation, object detection, and precision landing.
 2. **ASCENT**: an automated battery swap base station. It extends mission duration through autonomous docking and battery exchange.
@@ -143,9 +144,11 @@ The full parameter list is also available in [`config/key_flight_params.md`](con
 
 ### 2.6 Operational Flow
 
-![Fig. 3: Operational flow of Seraph Zenith](images/fig3_operational_flow.png)
-
-*Fig. 3: Operational flow of Seraph Zenith.*
+<p align="center">
+  <img src="images/fig3_operational_flow.png" alt="Fig. 3: Operational flow of Seraph Zenith" width="300">
+  <br>
+  <em>Fig. 3: Operational flow of Seraph Zenith.</em>
+</p>
 
 | Stage | Detail |
 |---|---|
@@ -243,9 +246,11 @@ The schematic splits the station into three independently powered zones:
 
 ## 4. System Integration
 
-![Fig. 6: Seraph Zenith Mark-2 and ASCENT integration](images/fig6_system_integration.png)
-
-*Fig. 6: Seraph Zenith Mark-2 and ASCENT integration.*
+<p align="center">
+  <img src="images/fig6_system_integration.png" alt="Fig. 6: Seraph Zenith Mark-2 and ASCENT integration" width="280">
+  <br>
+  <em>Fig. 6: Seraph Zenith Mark-2 and ASCENT integration.</em>
+</p>
 
 | Step | Side | Action |
 |---|---|---|
