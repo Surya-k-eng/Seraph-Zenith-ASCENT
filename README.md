@@ -4,6 +4,13 @@
 **Team ID:** 10732  
 **Recognition:** Finalist, ISRO IRoC-U 2026
 
+<p align="center">
+  <img src="images/drone_assembled_1.jpg" alt="Seraph Zenith Mark 2, fully assembled, view 1" width="49%">
+  <img src="images/drone_assembled_2.jpg" alt="Seraph Zenith Mark 2, fully assembled, view 2" width="49%">
+  <br>
+  <em>Seraph Zenith Mark 2, fully assembled (unlabelled views).</em>
+</p>
+
 This repository is the full text and figure set of the team's Final Project Report. The original PDF is included at [`docs/Final_Project_Report.pdf`](docs/Final_Project_Report.pdf).
 
 ## Contents
